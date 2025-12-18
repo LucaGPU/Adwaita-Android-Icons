@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Splash Screen -->
+    <color name="splashColor">#222222</color>
+
+    <!-- Shortcut Icons -->
+    <color name="shortcutIconBackground">#fff</color>
+    <color name="shortcutIconForeground">#000</color>
+
+    <!-- Icons -->
+    <color name="icon_color">#000</color>
+    <color name="icon_background_color">#ffffffff</color>
+
+    <!-- Smart Launcher theming -->
+    <color name="org.icontheme.icon_background_color">@color/icon_background_color</color>
+    <color name="org.icontheme.icon_color">@color/icon_color</color>
+
+    <!-- Clock -->
+    <color name="clockColor">#000</color>
+</resources>
